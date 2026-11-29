@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-11-29T09:52:56+00:00",
+  "updated_at": "2026-11-29T09:53:01+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -303,6 +303,13 @@
       "thumb": "饼饼の草莓夹心云脆脆.bds_py_26_light_thumb.png",
       "full": "饼饼の草莓夹心云脆脆.bds_py_26_light_thumb.png",
       "file_id": "1fe9776e7946936e41323d4cfcf52803"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の草莓夹心云ios27脆脆.bdi",
+      "thumb": "饼饼の草莓夹心云ios27脆脆.bdi_py_26_light_thumb.png",
+      "full": "饼饼の草莓夹心云ios27脆脆.bdi_py_26_light_thumb.png",
+      "file_id": "97ad69748065a2292d479b5c959abf01"
     }
   ]
 }
