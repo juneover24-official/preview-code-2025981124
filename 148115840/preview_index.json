@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-11-29T09:52:02+00:00",
+  "updated_at": "2026-11-29T09:52:29+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -270,13 +270,6 @@
       "file_id": "6064ba89756fbdfff409bb37e1de69fe"
     },
     {
-      "name": "饼饼の草莓夹心云[闷闷]",
-      "file": "饼饼の草莓夹心云闷闷.bds",
-      "thumb": "饼饼の草莓夹心云闷闷.bds_py_26_light_thumb.png",
-      "full": "饼饼の草莓夹心云闷闷.bds_py_26_light_thumb.png",
-      "file_id": "daa9b11b4aab7c6d6e8e1e99da7299d4"
-    },
-    {
       "name": "乐妍底包",
       "file": "饼饼の草莓夹心云ios26闷闷.bdi",
       "thumb": "饼饼の草莓夹心云ios26闷闷.bdi_py_26_light_thumb.png",
@@ -289,6 +282,13 @@
       "thumb": "饼饼の草莓夹心云ios26脆脆.bdi_py_26_light_thumb.png",
       "full": "饼饼の草莓夹心云ios26脆脆.bdi_py_26_light_thumb.png",
       "file_id": "7c9dbc0575874f6813cd906da7e390b8"
+    },
+    {
+      "name": "饼饼の草莓夹心云[闷闷]",
+      "file": "饼饼の草莓夹心云闷闷.bds",
+      "thumb": "饼饼の草莓夹心云闷闷.bds_py_26_light_thumb.png",
+      "full": "饼饼の草莓夹心云闷闷.bds_py_26_light_thumb.png",
+      "file_id": "daa9b11b4aab7c6d6e8e1e99da7299d4"
     }
   ]
 }
