@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-11-29T09:53:37+00:00",
+  "updated_at": "2026-11-29T09:53:53+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -310,6 +310,13 @@
       "thumb": "饼饼の草莓夹心云ios27脆脆.bdi_py_26_light_thumb.png",
       "full": "饼饼の草莓夹心云ios27脆脆.bdi_py_26_light_thumb.png",
       "file_id": "97ad69748065a2292d479b5c959abf01"
+    },
+    {
+      "name": "饼饼の草莓夹心云[闷闷]−灰底",
+      "file": "饼饼の草莓夹心云闷闷灰底.bds",
+      "thumb": "饼饼の草莓夹心云闷闷灰底.bds_py_26_light_thumb.png",
+      "full": "饼饼の草莓夹心云闷闷灰底.bds_py_26_light_thumb.png",
+      "file_id": "0a30db4a71a27cde76f3c349a0a3d9a9"
     }
   ]
 }
