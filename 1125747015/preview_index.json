@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "1125747015",
-  "updated_at": "2026-12-03T10:10:57+00:00",
+  "updated_at": "2026-12-03T10:11:03+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -249,13 +249,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "饼饼の古早泡泡贴ios26脆脆.bdi",
-      "thumb": "饼饼の古早泡泡贴ios26脆脆.bdi_py_26_light_thumb.png",
-      "full": "饼饼の古早泡泡贴ios26脆脆.bdi_py_26_light_thumb.png",
-      "file_id": "8f4859cd9d63e6a1bf6dc7f4edfef3f9"
-    },
-    {
-      "name": "乐妍底包",
       "file": "饼饼の古早泡泡贴ios27有动效脆脆.bdi",
       "thumb": "饼饼の古早泡泡贴ios27有动效脆脆.bdi_py_26_light_thumb.png",
       "full": "饼饼の古早泡泡贴ios27有动效脆脆.bdi_py_26_light_thumb.png",
@@ -288,6 +281,13 @@
       "thumb": "饼饼の古早泡泡贴ios26有动效脆脆.bdi_py_26_light_thumb.png",
       "full": "饼饼の古早泡泡贴ios26有动效脆脆.bdi_py_26_light_thumb.png",
       "file_id": "7d45f78f5888002f1f48f2168bff31e2"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の古早泡泡贴ios26脆脆.bdi",
+      "thumb": "饼饼の古早泡泡贴ios26脆脆.bdi_py_26_light_thumb.png",
+      "full": "饼饼の古早泡泡贴ios26脆脆.bdi_py_26_light_thumb.png",
+      "file_id": "8f4859cd9d63e6a1bf6dc7f4edfef3f9"
     }
   ]
 }
