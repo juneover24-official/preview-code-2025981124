@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "1015349874",
-  "updated_at": "2026-12-06T16:26:57+00:00",
+  "updated_at": "2026-12-06T16:27:20+00:00",
   "skins": [
     {
       "name": "饼饼の喵的起司我了[脆脆]",
@@ -296,6 +296,13 @@
       "thumb": "饼饼の栗栗皆幸福ios27可爱-无背景.bdi_py_26_light_thumb.png",
       "full": "饼饼の栗栗皆幸福ios27可爱-无背景.bdi_py_26_light_thumb.png",
       "file_id": "a0d3267d83a68ee1bf633ab72893b26d"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の我草莓招了有动效.bdi",
+      "thumb": "饼饼の我草莓招了有动效.bdi_py_26_light_thumb.png",
+      "full": "饼饼の我草莓招了有动效.bdi_py_26_light_thumb.png",
+      "file_id": "9b577417d6c9c543035fe3bcb2c9cb8b"
     }
   ]
 }
