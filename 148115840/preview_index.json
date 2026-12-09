@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-12-09T10:03:15+00:00",
+  "updated_at": "2026-12-09T10:03:37+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -326,13 +326,6 @@
       "file_id": "83fb5902b172ba3ca636c439cbf59765"
     },
     {
-      "name": "饼饼の天降小雪星[蓝色底]",
-      "file": "饼饼の天降小雪星蓝色底.bds",
-      "thumb": "饼饼の天降小雪星蓝色底.bds_py_26_light_thumb.png",
-      "full": "饼饼の天降小雪星蓝色底.bds_py_26_light_thumb.png",
-      "file_id": "71343e772a3c6c29b6b62fb274427083"
-    },
-    {
       "name": "乐妍底包",
       "file": "饼饼の天降小雪星ios27棕色底.bdi",
       "thumb": "饼饼の天降小雪星ios27棕色底.bdi_py_26_light_thumb.png",
@@ -373,6 +366,13 @@
       "thumb": "饼饼の天降小雪星ios26棕色底.bdi_py_26_light_thumb.png",
       "full": "饼饼の天降小雪星ios26棕色底.bdi_py_26_light_thumb.png",
       "file_id": "79b98bdc836f72b453f34b7e62b4c5f1"
+    },
+    {
+      "name": "饼饼の天降小雪星[蓝色底]",
+      "file": "饼饼の天降小雪星蓝色底.bds",
+      "thumb": "饼饼の天降小雪星蓝色底.bds_py_26_light_thumb.png",
+      "full": "饼饼の天降小雪星蓝色底.bds_py_26_light_thumb.png",
+      "file_id": "71343e772a3c6c29b6b62fb274427083"
     }
   ]
 }
