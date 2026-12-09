@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-12-09T09:59:01+00:00",
+  "updated_at": "2026-12-09T09:59:06+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -366,6 +366,13 @@
       "thumb": "饼饼の天降小雪星棕色底.bds_py_26_light_thumb.png",
       "full": "饼饼の天降小雪星棕色底.bds_py_26_light_thumb.png",
       "file_id": "14057298cbcfecd322795a158d6ab192"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の天降小雪星ios27棕色底.bdi",
+      "thumb": "饼饼の天降小雪星ios27棕色底.bdi_py_26_light_thumb.png",
+      "full": "饼饼の天降小雪星ios27棕色底.bdi_py_26_light_thumb.png",
+      "file_id": "6ae58baa657575aa7c07753b64fc755e"
     }
   ]
 }
