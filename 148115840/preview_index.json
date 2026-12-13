@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-12-13T10:29:33+00:00",
+  "updated_at": "2026-12-13T10:29:55+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -380,6 +380,13 @@
       "thumb": "饼饼の紫色的花语ios27闷闷.bdi_py_26_light_thumb.png",
       "full": "饼饼の紫色的花语ios27闷闷.bdi_py_26_light_thumb.png",
       "file_id": "44a0486c1a667923bb7be4f67a094846"
+    },
+    {
+      "name": "饼饼の紫色的花语[闷闷]−灰底",
+      "file": "饼饼の紫色的花语闷闷灰底.bds",
+      "thumb": "饼饼の紫色的花语闷闷灰底.bds_py_26_light_thumb.png",
+      "full": "饼饼の紫色的花语闷闷灰底.bds_py_26_light_thumb.png",
+      "file_id": "2dc5bab07fbde9843bcd50c722616a15"
     }
   ]
 }
