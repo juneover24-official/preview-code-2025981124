@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-12-13T10:33:57+00:00",
+  "updated_at": "2026-12-13T10:34:11+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -396,13 +396,6 @@
       "file_id": "44a0486c1a667923bb7be4f67a094846"
     },
     {
-      "name": "饼饼の紫色的花语[脆脆]−灰底",
-      "file": "饼饼の紫色的花语脆脆灰底.bds",
-      "thumb": "饼饼の紫色的花语脆脆灰底.bds_py_26_light_thumb.png",
-      "full": "饼饼の紫色的花语脆脆灰底.bds_py_26_light_thumb.png",
-      "file_id": "67fa1c1528eda8b810e9503823e6b61b"
-    },
-    {
       "name": "乐妍底包",
       "file": "饼饼の紫色的花语ios26脆脆.bdi",
       "thumb": "饼饼の紫色的花语ios26脆脆.bdi_py_26_light_thumb.png",
@@ -429,6 +422,13 @@
       "thumb": "饼饼の紫色的花语闷闷.bds_py_26_light_thumb.png",
       "full": "饼饼の紫色的花语闷闷.bds_py_26_light_thumb.png",
       "file_id": "289d27a9e4afbfc9a91a60455805397e"
+    },
+    {
+      "name": "饼饼の紫色的花语[脆脆]−灰底",
+      "file": "饼饼の紫色的花语脆脆灰底.bds",
+      "thumb": "饼饼の紫色的花语脆脆灰底.bds_py_26_light_thumb.png",
+      "full": "饼饼の紫色的花语脆脆灰底.bds_py_26_light_thumb.png",
+      "file_id": "67fa1c1528eda8b810e9503823e6b61b"
     }
   ]
 }
