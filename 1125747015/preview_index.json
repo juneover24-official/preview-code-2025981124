@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "1125747015",
-  "updated_at": "2026-12-17T06:48:52+00:00",
+  "updated_at": "2026-12-17T06:49:12+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -295,6 +295,13 @@
       "thumb": "饼饼の圣诞泡泡贴ios26闷闷.bdi_py_26_light_thumb.png",
       "full": "饼饼の圣诞泡泡贴ios26闷闷.bdi_py_26_light_thumb.png",
       "file_id": "6ae787c538f93e7fd2ef7778b57397a6"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の圣诞泡泡贴ios26有动效闷闷.bdi",
+      "thumb": "饼饼の圣诞泡泡贴ios26有动效闷闷.bdi_py_26_light_thumb.png",
+      "full": "饼饼の圣诞泡泡贴ios26有动效闷闷.bdi_py_26_light_thumb.png",
+      "file_id": "7af400c75d40d82a9ae74a1a34b3521c"
     }
   ]
 }
