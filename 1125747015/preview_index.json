@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "1125747015",
-  "updated_at": "2026-12-19T08:42:34+00:00",
+  "updated_at": "2026-12-19T08:43:32+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -365,6 +365,13 @@
       "thumb": "饼饼の圣诞泡泡贴有动效脆脆灰底.bds_py_26_light_thumb.png",
       "full": "饼饼の圣诞泡泡贴有动效脆脆灰底.bds_py_26_light_thumb.png",
       "file_id": "a7b38a3e729cb64101a8f5ee587ca54e"
+    },
+    {
+      "name": "饼饼の圣诞泡泡贴[有动效闷闷]−灰底",
+      "file": "饼饼の圣诞泡泡贴有动效闷闷灰底.bds",
+      "thumb": "饼饼の圣诞泡泡贴有动效闷闷灰底.bds_py_26_light_thumb.png",
+      "full": "饼饼の圣诞泡泡贴有动效闷闷灰底.bds_py_26_light_thumb.png",
+      "file_id": "743eb47bb98f20f9996dc1b58ed16362"
     }
   ]
 }
