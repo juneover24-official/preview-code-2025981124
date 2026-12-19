@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-12-19T08:35:19+00:00",
+  "updated_at": "2026-12-19T08:35:24+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -446,13 +446,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "饼饼の呆萌点不烧心ios27闷闷.bdi",
-      "thumb": "饼饼の呆萌点不烧心ios27闷闷.bdi_py_26_light_thumb.png",
-      "full": "饼饼の呆萌点不烧心ios27闷闷.bdi_py_26_light_thumb.png",
-      "file_id": "2bf09f3352329f0af5887b2cfcc5245a"
-    },
-    {
-      "name": "乐妍底包",
       "file": "饼饼の呆萌点不烧心ios26脆脆.bdi",
       "thumb": "饼饼の呆萌点不烧心ios26脆脆.bdi_py_26_light_thumb.png",
       "full": "饼饼の呆萌点不烧心ios26脆脆.bdi_py_26_light_thumb.png",
@@ -471,6 +464,13 @@
       "thumb": "饼饼の呆萌点不烧心闷闷灰底.bds_py_26_light_thumb.png",
       "full": "饼饼の呆萌点不烧心闷闷灰底.bds_py_26_light_thumb.png",
       "file_id": "c35d7e890fffca5e7794cd2f59d200a4"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の呆萌点不烧心ios27闷闷.bdi",
+      "thumb": "饼饼の呆萌点不烧心ios27闷闷.bdi_py_26_light_thumb.png",
+      "full": "饼饼の呆萌点不烧心ios27闷闷.bdi_py_26_light_thumb.png",
+      "file_id": "2bf09f3352329f0af5887b2cfcc5245a"
     }
   ]
 }
