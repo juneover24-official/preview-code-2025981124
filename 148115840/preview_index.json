@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "148115840",
-  "updated_at": "2026-12-19T08:35:55+00:00",
+  "updated_at": "2026-12-19T08:37:49+00:00",
   "skins": [
     {
       "name": "饼饼の小熊的调色盘[脆脆]",
@@ -478,6 +478,13 @@
       "thumb": "饼饼の呆萌点不烧心脆脆.bds_py_26_light_thumb.png",
       "full": "饼饼の呆萌点不烧心脆脆.bds_py_26_light_thumb.png",
       "file_id": "1413b8d4b067cd81ae394adbb6d867cf"
+    },
+    {
+      "name": "饼饼の呆萌点不烧心[脆脆]−灰底",
+      "file": "饼饼の呆萌点不烧心脆脆灰底.bds",
+      "thumb": "饼饼の呆萌点不烧心脆脆灰底.bds_py_26_light_thumb.png",
+      "full": "饼饼の呆萌点不烧心脆脆灰底.bds_py_26_light_thumb.png",
+      "file_id": "0ace439237c8587cd09834cf58aefa92"
     }
   ]
 }
