@@ -1,7 +1,7 @@
 {
   "qq_number": "2025981124",
   "group_number": "1138636685",
-  "updated_at": "2026-12-22T03:37:17+00:00",
+  "updated_at": "2026-12-22T03:38:13+00:00",
   "skins": [
     {
       "name": "饼饼の诞诞的就会顺顺的[闷闷]",
@@ -30,6 +30,13 @@
       "thumb": "饼饼の诞诞的就会顺顺的闷闷灰底.bds_py_26_light_thumb.png",
       "full": "饼饼の诞诞的就会顺顺的闷闷灰底.bds_py_26_light_thumb.png",
       "file_id": "3f45565f9d325441f6465e59d920e89d"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "饼饼の诞诞的就会顺顺的ios26闷闷.bdi",
+      "thumb": "饼饼の诞诞的就会顺顺的ios26闷闷.bdi_py_26_light_thumb.png",
+      "full": "饼饼の诞诞的就会顺顺的ios26闷闷.bdi_py_26_light_thumb.png",
+      "file_id": "b591fb0af7a858e4f85067e80a3784e2"
     }
   ]
 }
